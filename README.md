@@ -1,0 +1,2 @@
+# starwish
+StarWish Game
